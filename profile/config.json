@@ -1,0 +1,20 @@
+{
+ "username": "taucantat",
+ "name": "NGUYEN",
+ "role": "Learning to code",
+ "location": "Vietnam",
+ "about": [
+  ["vibe coding :)", "today"],
+  ["exploring AI", "this week"],
+  ["made a Blox Fruits script called DSVN with a friend", "earlier"],
+  ["started coding in grade 8", "the beginning"]
+ ],
+ "stack": ["Git", "GitHub", "Node.js", "Grok Build", "Claude", "ChatGPT", "VS Code"],
+ "project": {"name": "DSVN-HUB", "url": "https://github.com/taucantat/DSVN-HUB", "text": "An old web profile project that is now lost"},
+ "links": [
+  ["GitHub", "https://github.com/taucantat"],
+  ["Facebook", "https://www.facebook.com/khoi.nguyen.795975/"],
+  ["TikTok", "https://www.tiktok.com/@nothing.nah11"],
+  ["Email", "mailto:fsafas215@gmail.com"]
+ ]
+}
